@@ -1,0 +1,38 @@
+
+[
+  {
+    "question": "What departments are available?",
+    "keywords": ["departments", "department", "branches"],
+    "answer": "The college offers programmes in Computer Science and Engineering, Electronics and Communication Engineering, Electrical and Electronics Engineering, Civil Engineering, Artificial Intelligence and Data Science, and Information Technology."
+  },
+  {
+    "question": "What courses are available?",
+    "keywords": ["courses", "course", "programmes", "study"],
+    "answer": "The undergraduate courses listed on the college website include BE Civil, BE CSE, BE EEE, BE ECE, BTech Artificial Intelligence and Data Science, and BTech Information Technology."
+  },
+  {
+    "question": "Where is the college located?",
+    "keywords": ["location", "address", "where", "college address"],
+    "answer": "Arunachala College of Engineering for Women is located at Thanka Gardens, Manavilai, Vellichanthai, Nagercoil, Kanyakumari District, Tamil Nadu - 629203."
+  },
+  {
+    "question": "What facilities are available?",
+    "keywords": ["facilities", "library", "hostel", "canteen", "lab"],
+    "answer": "The college website lists facilities including a central library, laboratories, computing facilities, hostel, canteen, internet browsing and conference hall."
+  },
+  {
+    "question": "How can I contact the college?",
+    "keywords": ["contact", "phone", "email", "telephone"],
+    "answer": "Email: acewomenscollege@gmail.com. Phone: 9487181849 or 04651-200123. Please verify contact details on the official website."
+  },
+  {
+    "question": "How can I apply for admission?",
+    "keywords": ["admission", "apply", "application", "join"],
+    "answer": "You can enquire about admission through the college website or admission office. Admission contact numbers listed are 9443418553 and 9487181849."
+  },
+  {
+    "question": "Is there a placement cell?",
+    "keywords": ["placement", "job", "career", "training"],
+    "answer": "Yes. The college has a Training and Placement Department that provides career preparation, mock interviews, aptitude training and placement support."
+  }
+]

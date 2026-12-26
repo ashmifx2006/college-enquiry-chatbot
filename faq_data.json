@@ -1,0 +1,122 @@
+
+{
+  "college": "Arunachala College of Engineering for Women",
+  "note": "Information based on the college website. Verify details before official use.",
+  "faqs": [
+    {
+      "category": "General",
+      "questions": [
+        "hi", "hello", "hey", "good morning",
+        "college name", "about the college",
+        "tell me about your college"
+      ],
+      "answer": "Hello! Welcome to Arunachala College of Engineering for Women, located in Nagercoil, Kanyakumari District, Tamil Nadu. I am your college enquiry assistant."
+    },
+    {
+      "category": "General",
+      "questions": ["thank you", "thanks", "bye"],
+      "answer": "You're welcome! Thank you for using the Arunachala College Enquiry Chatbot. All the best with your studies!"
+    },
+    {
+      "category": "Departments",
+      "questions": [
+        "departments", "what departments are there",
+        "list of departments", "engineering branches",
+        "which branches are available"
+      ],
+      "answer": "The college website lists programmes in Computer Science and Engineering (CSE), Electronics and Communication Engineering (ECE), Electrical and Electronics Engineering (EEE), Civil Engineering, Artificial Intelligence and Data Science (AI&DS), Information Technology (IT), Cybersecurity and Artificial Intelligence and Machine Learning. Please check the latest official department list."
+    },
+    {
+      "category": "AI and Data Science",
+      "questions": [
+        "ai and data science",
+        "ai ds department",
+        "tell me about ai ds",
+        "what is artificial intelligence and data science"
+      ],
+      "answer": "The Artificial Intelligence and Data Science programme focuses on artificial intelligence, data analysis, programming, machine learning and related technologies."
+    },
+    {
+      "category": "Courses",
+      "questions": [
+        "courses available",
+        "what courses are offered",
+        "list of courses",
+        "ug courses",
+        "degree programmes"
+      ],
+      "answer": "The college website lists undergraduate programmes including BE Civil Engineering, BE Computer Science and Engineering, BE Electronics and Communication Engineering, BE Electrical and Electronics Engineering, BTech Artificial Intelligence and Data Science, BTech Information Technology, and additional programmes including Cybersecurity and Artificial Intelligence and Machine Learning. The website also lists postgraduate programmes. Contact the college for the current course availability."
+    },
+    {
+      "category": "Admissions",
+      "questions": [
+        "admission",
+        "how to apply for admission",
+        "admission process",
+        "how can i join college"
+      ],
+      "answer": "Students can enquire about admission through the college website or admission office. Contact the admission helpline at 9443418553 or 9487181849 for application details and eligibility."
+    },
+    {
+      "category": "Admissions",
+      "questions": [
+        "documents required",
+        "documents for admission",
+        "certificates needed"
+      ],
+      "answer": "Required documents depend on the admission category. Please contact the admission office for the latest document checklist."
+    },
+    {
+      "category": "Fees",
+      "questions": [
+        "fees", "fee structure",
+        "tuition fee", "college fees",
+        "how much is the fee"
+      ],
+      "answer": "For the latest fee structure, please contact the college admission or accounts office. Fees may vary depending on the programme and academic year."
+    },
+    {
+      "category": "Facilities",
+      "questions": [
+        "facilities",
+        "college facilities",
+        "what facilities are available",
+        "library and hostel",
+        "college infrastructure"
+      ],
+      "answer": "The college website lists facilities such as a central library, computer facilities, laboratories, workshops, hostel, canteen, internet browsing, conference hall and transport facilities."
+    },
+    {
+      "category": "Placements",
+      "questions": [
+        "placements",
+        "placement details",
+        "job opportunities",
+        "placement training",
+        "placement cell"
+      ],
+      "answer": "The college has a Training and Placement Department. For current placement information and training details, contact the placement office at 8438476926."
+    },
+    {
+      "category": "Contact",
+      "questions": [
+        "contact",
+        "phone number",
+        "email address",
+        "contact details",
+        "college phone number"
+      ],
+      "answer": "College address: Thanka Gardens, Manavilai, Vellichanthai, Nagercoil, Kanyakumari District, Tamil Nadu - 629203. Email: acewomenscollege@gmail.com. Phone: 9487181849. Website: www.arunachalacollege.com."
+    },
+    {
+      "category": "Location",
+      "questions": [
+        "where is the college",
+        "college location",
+        "college address",
+        "where is arunachala college located"
+      ],
+      "answer": "Arunachala College of Engineering for Women is located at Thanka Gardens, Manavilai, Vellichanthai, Nagercoil, Kanyakumari District, Tamil Nadu - 629203."
+    }
+  ]
+}
